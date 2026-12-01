@@ -1,6 +1,10 @@
-# noqeri-time
+# Epoch ()
 
-Part of the Noqeri project ecosystem.
+**Time and timestamps.**
+
+## Overview
+
+Epoch provides time types, timestamp handling, clocks, durations, and time calculations.
 
 ## License
 
