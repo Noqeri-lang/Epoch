@@ -1,4 +1,4 @@
-# Epoch (noqeri-time)
+# Epoch
 
 **Time and timestamps.**
 
